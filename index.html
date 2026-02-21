@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Special Memory</title>
+
+<style>
+body {
+margin: 0;
+background: black;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+overflow: hidden;
+}
+
+img {
+position: absolute;
+width: 100%;
+height: 100%;
+object-fit: cover;
+}
+
+button {
+position: absolute;
+bottom: 50px;
+left: 50%;
+transform: translateX(-50%);
+z-index: 2;
+padding: 18px 35px;
+font-size: 22px;
+border: none;
+border-radius: 50px;
+background: linear-gradient(135deg, #ffffff, #e6e6e6);
+cursor: pointer;
+box-shadow: 0 4px 15px rgba(255, 255, 255, 0.2);
+transition: all 0.3s ease;
+font-weight: bold;
+}
+
+button:hover {
+background: white;
+}
+
+button:active {
+transform: scale(0.95);
+}
+</style>
+</head>
+
+<body>
+
+<img src="Aram_Khachaturian_photo_1.jpg">
+
+<button onclick="playMusic()">▶ Play</button>
+
+<audio id="audio">
+<source src="Aram_Xachatryan_-_maskarad_(mp3.pm).mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function playMusic() {
+document.getElementById("audio").play();
+}
+</script>
+
+</body>
+</html>
